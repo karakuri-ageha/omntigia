@@ -1,3 +1,8 @@
+---
+permalink: /chapters/chapter-06.html
+redirect_from:
+  - "/第6章.html"
+---
 ## 6. 代償
 
 101%以降の領域に到達するためのもうひとつの条件。151%以降は代償のみが唯一の手段となる。

@@ -1,3 +1,8 @@
+---
+permalink: /chapters/chapter-01.html
+redirect_from:
+  - "/第1章.html"
+---
 ## 1. 概要
 
 ### 1.1 定義

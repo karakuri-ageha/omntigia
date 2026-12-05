@@ -1,3 +1,8 @@
+---
+permalink: /chapters/chapter-04.html
+redirect_from:
+  - "/第4章.html"
+---
 ## 4. 変換率
 
 オムンティギアを変換する際の効率を示す指標。

@@ -1,3 +1,8 @@
+---
+permalink: /appendices/appendix-b.html
+redirect_from:
+  - "/付録B.html"
+---
 ## 付録B：FAQ
 
 ### B-1. 基本

@@ -1,3 +1,8 @@
+---
+permalink: /appendices/appendix-a.html
+redirect_from:
+  - "/付録A.html"
+---
 ## 付録A：用語集
 
 ### A-1. 基本概念

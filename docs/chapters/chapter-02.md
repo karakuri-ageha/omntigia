@@ -1,3 +1,8 @@
+---
+permalink: /chapters/chapter-02.html
+redirect_from:
+  - "/第2章.html"
+---
 ## 2. 操作パターン
 
 生物がオムンティギアに対して行える操作は以下の11種類。

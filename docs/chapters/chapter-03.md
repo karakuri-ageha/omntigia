@@ -1,3 +1,8 @@
+---
+permalink: /chapters/chapter-03.html
+redirect_from:
+  - "/第3章.html"
+---
 ## 3. 形態変化
 
 オムンティギアは作用を加えることで、現象または物質に変換される。
